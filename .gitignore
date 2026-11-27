@@ -1,0 +1,10 @@
+/private/
+/work/
+/InstallAssistant-*.pkg
+/com.apple.recovery.boot/
+/EFI/OC/Drivers/HfsPlus.efi
+/EFI/OC/Drivers/apfs_aligned.efi
+/EFI/OC/Kexts/SimpleBCM.kext/
+/EFI/OC/Kexts/IntelMausi.kext/
+.DS_Store
+._*
