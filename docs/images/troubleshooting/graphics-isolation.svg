@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="239" viewBox="0 0 1040 239" role="img" aria-labelledby="title desc">
+<title id="title">拆开核显与 Wi-Fi 测试</title>
+<desc id="desc">23:33  Release + 核显加速 + SimpleBCM → HDMI 黑屏。23:37  保留核显加速，仅停用 SimpleBCM，21 个文件通过读回。23:48  换主板 DP 输出后进入 Tahoe 桌面</desc>
+<rect width="1040" height="239" rx="12" fill="#101713"/>
+<rect x="1" y="1" width="1038" height="237" rx="12" fill="none" stroke="#35443b"/>
+<path d="M 24 65 H 1016" stroke="#35443b"/>
+<text x="36" y="43" fill="#f0f4f1" font-size="25" font-family="system-ui, sans-serif" font-weight="650">拆开核显与 Wi-Fi 测试</text>
+<text x="1004" y="41" text-anchor="end" fill="#a1b0a5" font-size="17" font-family="system-ui, sans-serif">11-27 23:33–23:48</text>
+<g font-size="21" font-family="Menlo, Consolas, monospace, sans-serif"><text x="36" y="109" fill="#e3e9e5">23:33  Release + 核显加速 + SimpleBCM → HDMI 黑屏</text>
+<text x="36" y="140" fill="#e3e9e5">23:37  保留核显加速，仅停用 SimpleBCM，21 个文件通过读回</text>
+<text x="36" y="171" fill="#a6d9a7">23:48  换主板 DP 输出后进入 Tahoe 桌面</text></g>
+<text x="36" y="215" fill="#a1b0a5" font-size="15" font-family="system-ui, sans-serif">记录图 · 两次 EFI 写入日志和实机反馈</text>
+</svg>

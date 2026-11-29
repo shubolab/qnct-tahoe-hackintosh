@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="270" viewBox="0 0 1040 270" role="img" aria-labelledby="title desc">
+<title id="title">首启 EFI 与安装版本</title>
+<desc id="desc">OpCore Simplify → OpenCore 1.0.8 · iMac20,1。QNCT / UHD 630 · RX 580 已拆除。Tahoe 26.6.2 (25G83) → 只用于恢复环境验证。安装目标 → Tahoe 26.7.3 (25G342) · ocvalidate 通过</desc>
+<rect width="1040" height="270" rx="12" fill="#101713"/>
+<rect x="1" y="1" width="1038" height="268" rx="12" fill="none" stroke="#35443b"/>
+<path d="M 24 65 H 1016" stroke="#35443b"/>
+<text x="36" y="43" fill="#f0f4f1" font-size="25" font-family="system-ui, sans-serif" font-weight="650">首启 EFI 与安装版本</text>
+<text x="1004" y="41" text-anchor="end" fill="#a1b0a5" font-size="17" font-family="system-ui, sans-serif">11-27 17:31–17:52</text>
+<g font-size="21" font-family="Menlo, Consolas, monospace, sans-serif"><text x="36" y="109" fill="#e3e9e5">OpCore Simplify → OpenCore 1.0.8 · iMac20,1</text>
+<text x="36" y="140" fill="#e3e9e5">QNCT / UHD 630 · RX 580 已拆除</text>
+<text x="36" y="171" fill="#e3e9e5">Tahoe 26.6.2 (25G83) → 只用于恢复环境验证</text>
+<text x="36" y="202" fill="#a6d9a7">安装目标 → Tahoe 26.7.3 (25G342) · ocvalidate 通过</text></g>
+<text x="36" y="246" fill="#a1b0a5" font-size="15" font-family="system-ui, sans-serif">记录图 · 根据会话与首启校验记录整理</text>
+</svg>

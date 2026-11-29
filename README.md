@@ -6,6 +6,8 @@
 | :---: | :---: |
 | <img src="docs/images/desktop.png" alt="QNCT 台式机和运行中的 Tahoe 桌面" width="420"> | <img src="docs/images/about-this-mac.png" alt="关于本机显示 macOS Tahoe 26.7.3、UHD 630 和 16 GB 内存" width="420"> |
 
+[带图的排障时间线](docs/troubleshooting.md) · [图文安装实录](https://shubolab.github.io/posts/qnct-tahoe-hackintosh/)
+
 ## 硬件与实测
 
 | 项目 | 配置与结果 |
