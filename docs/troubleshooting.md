@@ -60,7 +60,23 @@
 
 ## 7. 22:43–23:15 · 开启 DEBUG、检查 BIOS，再进入设置助理
 
-将 OpenCore DEBUG 写到安装 U 盘，保留当时可出画面的 `-igfxvesa`。旧日志中的 UEFI 变量写入 `Invalid Parameter` 是固件方向的线索。核对过的方向包括 UEFI/CSM、Fast Boot、XHCI Hand-off、Internal Graphics 和 DVMT。调整 BIOS 后，`macOS Installer` 越过了禁止符号并显示进度条，随后进入设置助理。会话里没有保存调整前后的 BIOS 值，无法把恢复归因于某一个开关。 [Dortania Coffee Lake 固件设置](https://dortania.github.io/OpenCore-Install-Guide/config.plist/coffee-lake.html#intel-bios-settings)
+将 OpenCore DEBUG 写到安装 U 盘，保留当时可出画面的 `-igfxvesa`。旧日志中有 UEFI 变量写入返回 `Invalid Parameter`，于是把 BIOS 列为下一轮排查方向。
+
+### BIOS 核对清单
+
+开机按 **Delete** 进 BIOS。先拍下或记下原值，再按这套 QNCT 单核显配置的建议逐项核对。菜单位置会随 BIOS 版本变化，通常从 **BIOS／Boot**、**Peripherals／USB Configuration** 和 **Chipset** 找起。
+
+- [ ] **CSM Support** 设为 `Disabled`，让 OpenCore 走纯 UEFI 引导。
+- [ ] **Secure Boot** 使用这套自定义 EFI 时设为 `Disabled`。这里指主板固件的 Secure Boot 开关。OpenCore 里的 `SecureBootModel` 是另一个配置项。
+- [ ] **Fast Boot** 排障期间设为 `Disabled`，让固件完整初始化并留出按 F12 的时间。
+- [ ] **XHCI Hand-off** 有此选项时设为 `Enabled`，核对安装 U 盘所用 USB 控制器的交接。
+- [ ] **Internal Graphics** 设为 `Enabled`。这台机器只用 QNCT 的 UHD 630。
+- [ ] **Initial Display Output** 有此选项时选 `IGFX`，显示器用主板 DP 直连。
+- [ ] **DVMT Pre-Allocated** 能设时选 `64 MB` 或以上。菜单隐藏或只有很低的预分配值时，先保留仓库 EFI 已有的 WhateverGreen `framebuffer-stolenmem` 补丁。
+
+**CFG Lock 和 VT-d 可以后查。** 仓库 EFI 的 `Kernel → Quirks` 已有 `AppleXcpmCfgLock = true` 和 `DisableIoMapper = true`。若 BIOS 提供 `CFG Lock`，可设为 `Disabled`。这套 EFI 允许先保留现有的 VT-d 设置。 [Dortania Coffee Lake 固件设置](https://dortania.github.io/OpenCore-Install-Guide/config.plist/coffee-lake.html#intel-bios-settings) · [技嘉同系列 BIOS 菜单参考](https://download.gigabyte.com/FileList/Manual/mb_manual_b360-m-aorus-pro_1003_e.pdf)
+
+保存后用同一支 U 盘和同一个 USB 口，按 **F12 → U 盘的 UEFI 启动项 → 内置盘的 `macOS Installer`** 重试。本次调整 BIOS 后，续装入口越过禁止符号并显示进度条，随后进入设置助理。因为当时没留存 BIOS 前后值，触发恢复的具体开关仍未确定。
 
 此时鼠标拖动和界面动画明显卡顿。随着安装完成，接下来需要恢复核显加速，BCM943602CS 的 Wi-Fi 也待单独验证。
 
